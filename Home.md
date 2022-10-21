@@ -1,6 +1,8 @@
 # DOOM Eternal Speedrun Utility
 **DESRU** is a free and open-source utility for DOOM Eternal speedrunning.
 
+### This Wiki is currently under construction. Please check back later when more information is added.
+
 ## Features
 - [Freescroll Emulation Macro](https://github.com/henyK/doom-eternal-macro)
   - The macro comes bundled with DESRU
